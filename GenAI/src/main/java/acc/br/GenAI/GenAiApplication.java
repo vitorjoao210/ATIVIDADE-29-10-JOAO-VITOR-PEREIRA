@@ -1,0 +1,15 @@
+package acc.br.GenAI; //
+
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.builder.SpringApplicationBuilder;
+
+@SpringBootApplication
+public class GenAiApplication {
+
+    public static void main(String[] args) {
+        new SpringApplicationBuilder(GenAiApplication.class)
+                .headless(false) 
+                .run(args);
+    }
+
+}
